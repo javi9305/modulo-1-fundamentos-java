@@ -1,0 +1,67 @@
+
+package Ejercicios;
+
+import java.util.Scanner;
+
+/*
+La pizzería Bella Napoli ofrece pizzas vegetarianas y no vegetarianas a sus 
+clientes. Los ingredientes para cada tipo de pizza aparecen a continuación.
+
+Ingredientes vegetarianos: Pimiento y tofu.
+Ingredientes no vegetarianos: Peperoni, Jamón y Salmón.
+Escribir un programa que pregunte al usuario si quiere una pizza vegetariana
+o no, y en función de su respuesta le muestre un menú con los ingredientes 
+disponibles para que elija. Solo se puede eligir un ingrediente además de la 
+mozzarella y el tomate que están en todas la pizzas. Al final se debe mostrar 
+por pantalla si la pizza elegida es vegetariana o no y todos los ingredientes 
+que lleva.
+
+*/
+
+public class Pizzeria {
+    public static void main(String[] args) {
+        //Declaracion de variable
+        String respuesta;
+        String ingrediente;
+        System.out.println("¿Desea una pizza vegetariana?");
+        //Objeto de tipo Scanner para ingresar datos por medio del teclado
+        Scanner consola = new Scanner(System.in);
+        respuesta = consola.nextLine();
+        
+        if("si".equals(respuesta)){
+            System.out.println("El menu es:");
+            System.out.println("1.Pimiento");
+            System.out.println("2.Tofu");
+            
+            System.out.println("¿Que ingrediente desea?");
+            ingrediente = consola.nextLine();
+            if("Pimiento".equals(ingrediente)){
+                System.out.println("Pizza Vegetariana con mozzarella,tomate y" + ingrediente);
+            }
+            else{
+               System.out.println("Pizza Vegetariana con mozzarella,tomate y" + ingrediente); 
+            }
+        }
+        else{
+            System.out.println("El menu es:");
+            System.out.println("1.Peperonni");
+            System.out.println("2.Jamon");
+            System.out.println("3.Salmon");
+            
+            System.out.println("¿Que ingrediente desea?");
+            ingrediente = consola.nextLine();
+            if("Pimiento".equals(ingrediente)){
+                System.out.println("Pizza Vegetariana con mozzarella,tomate y " + ingrediente);
+            }
+            else if("Jamon".equals(ingrediente)){
+               System.out.println("Pizza Vegetariana con mozzarella,tomate y " + ingrediente); 
+            }
+            else{
+            System.out.println("Pizza Vegetariana con mozzarella,tomate y " + ingrediente);
+            }
+            
+            
+        }
+    }
+  
+}
